@@ -1,10 +1,10 @@
 // ==UserScript==
-// @name         wake lock
+// @name         TIP2 surveillance
 // @namespace    http://tampermonkey.net/
-// @version      2026-12-06
-// @description  try to take over the world!
+// @version      1.0.0
+// @description  Surveille les modifications dans TIP2
 // @author       Chfo
-// @match        https://*/*
+// @match        https://tip2.sbb.ch/*
 // @icon         data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 // @grant        none
 // ==/UserScript==
